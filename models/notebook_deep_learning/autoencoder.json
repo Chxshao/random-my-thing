@@ -1,0 +1,6 @@
+{
+  "threshold": 0.010240500568197804,
+  "score_kind": "Autoencoder",
+  "selection_split": "validation",
+  "random_state": 42
+}

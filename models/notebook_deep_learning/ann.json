@@ -1,0 +1,6 @@
+{
+  "threshold": 0.9113978743553162,
+  "score_kind": "ANN",
+  "selection_split": "validation",
+  "random_state": 42
+}

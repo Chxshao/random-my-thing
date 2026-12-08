@@ -1,0 +1,10 @@
+{
+  "threshold": 6.193787157826591e-06,
+  "threshold_strategy": "validation_recall_at_least_0.95",
+  "score_kind": "XGBoost",
+  "feature_version": 3,
+  "score_sign": 1,
+  "decision_mode": "score_threshold",
+  "balance_rule_feature": null,
+  "precision_target": null
+}

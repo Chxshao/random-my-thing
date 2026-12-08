@@ -1,0 +1,6 @@
+{
+  "model": "ANN",
+  "selection_metric": "validation_auc_pr",
+  "validation_auc_pr": 0.9252091192389701,
+  "validation_auc_roc": 0.9976595100369038
+}

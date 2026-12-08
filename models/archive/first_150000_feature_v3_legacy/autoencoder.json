@@ -1,0 +1,10 @@
+{
+  "threshold": 91.42386627197266,
+  "threshold_strategy": "validation_f1",
+  "score_kind": "Autoencoder",
+  "feature_version": 3,
+  "score_sign": 1,
+  "decision_mode": "balance_rule_only",
+  "balance_rule_feature": "origin_exact_debit",
+  "precision_target": 0.9
+}

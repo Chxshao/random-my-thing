@@ -1,0 +1,8 @@
+{
+  "threshold": 0.5941747204024378,
+  "threshold_strategy": "validation_f1",
+  "score_kind": "Random Forest",
+  "feature_version": 4,
+  "score_sign": 1,
+  "decision_mode": "score_threshold"
+}

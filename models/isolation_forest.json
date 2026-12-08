@@ -1,0 +1,8 @@
+{
+  "threshold": -0.003483931298763121,
+  "threshold_strategy": "validation_f1",
+  "score_kind": "Isolation Forest",
+  "feature_version": 4,
+  "score_sign": -1,
+  "decision_mode": "score_threshold"
+}

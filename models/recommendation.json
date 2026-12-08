@@ -1,0 +1,6 @@
+{
+  "model": "Random Forest",
+  "selection_metric": "validation_auc_pr",
+  "validation_auc_pr": 0.9987347042516559,
+  "validation_auc_roc": 0.9999801649976202
+}

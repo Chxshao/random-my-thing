@@ -1,0 +1,10 @@
+{
+  "threshold": 0.02092202939093113,
+  "threshold_strategy": "validation_recall_at_least_0.95",
+  "score_kind": "ANN",
+  "feature_version": 3,
+  "score_sign": 1,
+  "decision_mode": "score_threshold",
+  "balance_rule_feature": null,
+  "precision_target": null
+}

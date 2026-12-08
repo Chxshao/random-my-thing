@@ -1,0 +1,10 @@
+{
+  "threshold": 0.00029496453851855374,
+  "threshold_strategy": "validation_recall_at_least_0.95",
+  "score_kind": "Random Forest",
+  "feature_version": 3,
+  "score_sign": 1,
+  "decision_mode": "score_threshold",
+  "balance_rule_feature": null,
+  "precision_target": null
+}

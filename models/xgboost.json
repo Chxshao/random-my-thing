@@ -1,0 +1,8 @@
+{
+  "threshold": 0.9990702271461487,
+  "threshold_strategy": "validation_f1",
+  "score_kind": "XGBoost",
+  "feature_version": 4,
+  "score_sign": 1,
+  "decision_mode": "score_threshold"
+}

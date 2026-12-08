@@ -1,0 +1,10 @@
+{
+  "threshold": -0.04286900961512985,
+  "threshold_strategy": "validation_f1",
+  "score_kind": "Isolation Forest",
+  "feature_version": 3,
+  "score_sign": -1,
+  "decision_mode": "balance_rule_only",
+  "balance_rule_feature": "origin_exact_debit",
+  "precision_target": 0.9
+}
